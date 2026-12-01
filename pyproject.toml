@@ -82,7 +82,7 @@ dev-pytest = [
   "pandas-stubs == 3.0.5.260914",
   "frequenz-repo-config[extra-lint-examples] == 0.18.0",
   "pytest-mock == 3.17.0",
-  "pytest-asyncio == 1.4.1",
+  "pytest-asyncio == 1.5.0",
   "async-solipsism == 0.10",
 ]
 dev = [
